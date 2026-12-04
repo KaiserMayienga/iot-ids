@@ -1,0 +1,11 @@
+{
+  "variant": "core",
+  "n_features": 11,
+  "macro_f1": 0.9348,
+  "false_positive_rate": 0.01018,
+  "attack_recall": 0.99784,
+  "model_size_kb": 9749.4,
+  "train_seconds": 869.7,
+  "latency_ms_single_flow": 8.682,
+  "latency_us_per_flow_batch": 436.86
+}

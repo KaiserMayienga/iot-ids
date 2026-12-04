@@ -1,0 +1,11 @@
+{
+  "variant": "with_dstport",
+  "n_features": 12,
+  "macro_f1": 0.9575,
+  "false_positive_rate": 0.01083,
+  "attack_recall": 0.99895,
+  "model_size_kb": 9606.8,
+  "train_seconds": 584.2,
+  "latency_ms_single_flow": 4.443,
+  "latency_us_per_flow_batch": 342.48
+}
