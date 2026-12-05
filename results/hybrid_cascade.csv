@@ -1,0 +1,4 @@
+allowed_attack_skip,share_sent_to_lgbm,share_skipped,fpr,attack_recall
+0.01,0.805,0.195,0.0147,0.9877
+0.05,0.7507,0.2493,0.0139,0.9488
+0.1,0.6955,0.3045,0.0139,0.8945
