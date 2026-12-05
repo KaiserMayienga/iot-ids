@@ -1,0 +1,26 @@
+[
+  {
+    "name": "mlp_fp32",
+    "size_kb": 18.6,
+    "macro_f1": 0.8998,
+    "mitm_f1": 0.5959,
+    "ransomware_f1": 0.7812,
+    "fpr": 0.05371,
+    "attack_recall": 0.99612,
+    "latency_ms_single": 0.037,
+    "latency_us_batch": 0.56,
+    "train_s": 16.8
+  },
+  {
+    "name": "mlp_int8",
+    "size_kb": 7.9,
+    "macro_f1": 0.8052,
+    "mitm_f1": 0.6022,
+    "ransomware_f1": 0.7752,
+    "fpr": 0.0522,
+    "attack_recall": 0.99648,
+    "latency_ms_single": 0.046,
+    "latency_us_batch": 0.75,
+    "train_s": 16.8
+  }
+]
