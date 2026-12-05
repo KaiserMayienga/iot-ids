@@ -1,0 +1,9 @@
+rows: 211043 -> 92636 after dropping 118407 duplicates
+model                   KB    single ms (median)   batch us/flow
+lgbm_t100_l15         1706                 0.181            73.0
+lgbm_t100_l31         3316                 0.226           108.0
+lgbm_t100_l7           878                 0.143            48.8
+lgbm_t200_l15         3425                 0.322           194.6
+lgbm_t25_l7            220                 0.099            12.0
+lgbm_t50_l15           848                 0.125            35.5
+lgbm_t50_l7            438                 0.110            25.2
