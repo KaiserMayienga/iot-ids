@@ -1,0 +1,5 @@
+detector,fpr,attack_recall,cost_per_1000_test_mix
+lgbm,0.0158,0.9985,8.7975
+OR lgbm + AE@1%,0.0236,0.9987,9.9849
+OR lgbm + AE@5%,0.06,0.9994,16.9473
+stacked (fixed),0.0173,0.9988,7.9879

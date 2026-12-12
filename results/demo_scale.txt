@@ -1,0 +1,18 @@
+== unseen=xss dial=off
+Caught 99/150 attacks | missed 51 | false alarms 4/150 normal flows
+Mean decision time 0.99 ms per flow (1 CPU thread, includes Python overhead)
+== unseen=xss dial=low
+Caught 142/150 attacks | missed 8 | false alarms 5/150 normal flows
+Mean decision time 0.59 ms per flow (1 CPU thread, includes Python overhead)
+== unseen=xss dial=high
+Caught 149/150 attacks | missed 1 | false alarms 16/150 normal flows
+Mean decision time 1.21 ms per flow (1 CPU thread, includes Python overhead)
+== unseen=password dial=off
+Caught 37/150 attacks | missed 113 | false alarms 7/150 normal flows
+Mean decision time 1.16 ms per flow (1 CPU thread, includes Python overhead)
+== unseen=password dial=low
+Caught 46/150 attacks | missed 104 | false alarms 7/150 normal flows
+Mean decision time 1.15 ms per flow (1 CPU thread, includes Python overhead)
+== unseen=password dial=high
+Caught 56/150 attacks | missed 94 | false alarms 15/150 normal flows
+Mean decision time 1.21 ms per flow (1 CPU thread, includes Python overhead)
